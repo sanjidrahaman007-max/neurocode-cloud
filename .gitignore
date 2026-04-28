@@ -1,0 +1,10 @@
+/node_modules
+/.next
+dist
+.env
+/backend/node_modules
+/frontend/node_modules
+/runner/node_modules
+/backend/db.sqlite
+.DS_Store
+coverage
